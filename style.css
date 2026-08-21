@@ -1,0 +1,173 @@
+* {
+    border:        none;
+    border-radius: 0;
+    font-family:   "Source Sans Pro", "FontAwesome 6 Free";
+    font-size:     15px;
+    box-shadow:    none;
+    text-shadow:   none;
+    transition-duration: 0s;
+}
+
+window#waybar {
+	/* (53, 185, 171, 1)*/
+    color: rgba(252, 210, 15, 1);
+	/* (23, 63, 79, 0.4);*/
+    background-color: rgba(35, 31, 32, 0.7);
+	/* (53, 185, 171, 0.4); */
+    border-bottom: 2px solid rgba(153, 0, 36, 0.4);
+}
+
+window#waybar.empty {
+    background-color: rgba(35, 31, 32, 0);
+    color: rgba(153, 0, 36, 1);
+    border-bottom: none;
+}
+window#waybar.empty .modules-center,
+window#waybar.empty .modules-center label {
+    font-size: 20px;
+}
+window#waybar.empty #window,
+window#waybar.empty label,
+window#waybar.empty .modules-left,
+window#waybar.empty .modules-right {
+    font-size: 12px;
+}
+
+#workspaces {
+    margin-right: 5px;
+}
+
+#custom-scratchpad {
+    margin-right: 5px;
+    padding: 0px 5px;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    color: rgba(53, 185, 171, 1);
+}
+
+#workspaces button.focused {
+    color: rgba(115, 186, 37, 1);
+}
+
+#workspaces button.visible {
+    color: rgba(115, 186, 37, 1);
+}
+
+#workspaces button.urgent {
+    color: rgba(33, 164, 223, 1);
+}
+
+
+/* Style for the container and all niri buttons */
+#niri-workspaces {
+    margin-right: 5px;
+}
+
+#niri-workspaces button {
+    padding: 0 5px;
+    color: rgba(53, 185, 171, 1); /* Match your default color */
+}
+
+/* Style specifically for the currently focused niri workspace button */
+#niri-workspaces button.focused {
+    color: rgba(115, 186, 37, 1); /* Match your desired focused color */
+    /* Optional: Add a distinct background or border */
+    background-color: rgba(115, 186, 37, 0.1); 
+    font-weight: bold;
+}
+
+
+#mode, 
+#battery, 
+#cpu, 
+#memory, 
+#network, 
+#bluetooth,
+#pulseaudio, 
+#idle_inhibitor, 
+#temperature,
+#custom-layout,
+#backlight {
+    margin: 0px 6px 0px 10px;
+/*    min-width: 30px;*/
+}
+
+#clock {
+    margin: 0px 6px 0px 10px;
+}
+
+#battery.warning {
+	/* (255, 210, 4, 1);*/
+   color: rgba(246, 128, 20, 1);
+}
+
+#battery.critical {
+    color: rgba(238, 46, 36, 1);
+}
+
+#battery.charging {
+    color: rgba(53, 185, 171, 1);
+}
+
+#bluetooth.disabled {
+    color: rgba(128, 128, 128, 1);
+}
+
+#bluetooth.off {
+    color: rgba(128, 128, 128, 1);
+}
+
+#bluetooth.connected {
+    color: rgba(115, 186, 37, 1);
+}
+
+/* Hidden by default */
+#cpu{
+    opacity: 0;
+    min-width: 0;
+    margin: 0;
+}
+#memory{
+    opacity: 0;
+    min-width: 0;
+    margin: 0;
+}
+
+#temperature {
+    opacity: 0;
+    min-width: 0;
+    margin: 0;
+}
+
+#backlight {
+    opacity: 0;
+    min-width: 0;
+    margin: 0;
+}
+
+/* Visible only when the workspace is empty */
+window#waybar.empty #cpu {
+    opacity: 1;
+    min-width: inherit;
+    padding: 0 5px;
+}
+
+window#waybar.empty #memory {
+    opacity: 1;
+    min-width: inherit;
+    padding: 0 5px;
+}
+
+window#waybar.empty #temperature {
+    opacity: 1;
+    min-width: inherit;
+    padding: 0 5px;
+}
+
+window#waybar.empty #backlight {
+    opacity: 1;
+    min-width: inherit;
+    padding: 0 5px;
+}
